@@ -450,7 +450,7 @@ module.exports = {
     //id of the sidebar
     {
       type: "category", // doc(default), 'link'(external links), 'ref'(page without without sidebar)
-      label: "Zowe fundamentals",
+      label: "Zowe fundamentals", // The text shown in the document sidebar for this document. Default value: title
       collapsed: false,
       items: [
         "getting-started/overview", //folder_name/file_name
