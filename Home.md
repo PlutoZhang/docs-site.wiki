@@ -435,3 +435,52 @@ The following process is recommended:
    - Jenkins pipeline issues must be resolved (broken links, missing files in config.js, etc...)
 
 11. Merge the PR.
+
+## How to update the sidebar?
+
+Sidebar is controlled by the file sidebar.js in the root directory. 
+
+### Understand the syntax
+
+Take the following `get started` sidebar as an example. 
+
+```
+module.exports = {
+  "getting-started": [
+    //id of the sidebar
+    {
+      type: "category", // doc(default), 'link'(external links), 'ref'(page without without sidebar)
+      label: "Zowe fundamentals",
+      collapsed: false,
+      items: [
+        "getting-started/overview", //folder_name/file_name
+        "getting-started/zowe-architecture",
+        "getting-started/freqaskques",
+      ],
+    },
+    "getting-started/summaryofchanges",
+    {
+      type: "category",
+      label: "Zowe quick start",
+      items: [
+        "getting-started/zowe-getting-started",
+        "getting-started/cli-getting-started",
+      ],
+    },
+  ],
+```
+Sidebar output: 
+```
+    Zowe fundamentals // Level 1
+        Zowe overview // Level 2
+        Zowe architecture 
+        Frequently Asked Questions
+    Release notes 
+    Zowe quick start
+        Getting started with Zowe
+        Zowe CLI quick start
+```
+For more information about how the sidebard works,  see Docusaurus docs: 
+### Procedure
+
+1. 
