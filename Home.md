@@ -480,7 +480,8 @@ Sidebar output:
         Getting started with Zowe
         Zowe CLI quick start
 ```
-For more information about how the sidebard works,  see Docusaurus docs: 
+For more information about how the sidebard works,  see Docusaurus docs: https://docusaurus.io/docs/sidebar#understanding-sidebar-items.
+
 ### Procedure
 
 1. 
