@@ -471,8 +471,8 @@ module.exports = {
 ```
 Sidebar output: 
 ```
-    Zowe fundamentals // Level 1
-        Zowe overview // Level 2
+    Zowe fundamentals // **Level 1**
+        Zowe overview // **Level 2**
         Zowe architecture 
         Frequently Asked Questions
     Release notes 
@@ -482,6 +482,10 @@ Sidebar output:
 ```
 For more information about how the sidebard works,  see Docusaurus docs: https://docusaurus.io/docs/sidebar#understanding-sidebar-items.
 
-### Procedure
+## How to add a note (note, tip, warning, error) using markdown.
 
-1. 
+
+
+https://docusaurus.io/docs/markdown-features/admonitions
+
+
