@@ -480,12 +480,27 @@ Sidebar output:
         Getting started with Zowe
         Zowe CLI quick start
 ```
-For more information about how the sidebard works,  see Docusaurus docs: https://docusaurus.io/docs/sidebar#understanding-sidebar-items.
+For more information about how the sidebard works,  see Docusaurus Docs: https://docusaurus.io/docs/sidebar#understanding-sidebar-items.
 
-## How to add a note (note, tip, warning, error) using markdown.
+## Tips for advanced markdown features
+
+Docusaurus supports the [standard Markdown syntax](https://daringfireball.net/projects/markdown/syntax), and also uses [MDX](https://mdxjs.com/) as the parsing engine, which can do much more than just parsing Markdown, like rendering React components inside your documents. 
+
+### note (note, tip, warning, error).
+
+Admonitions are wrapped by a set of 3 colons. For more information about the markdown syntax, see Docusaurus Docs: https://docusaurus.io/docs/markdown-features/admonitions. 
+
+### Inline TOC
+
+Each Markdown document displays a tab of content on the top-right corner. But it is also possible to display an inline table of contents directly inside a markdown document. For more information about the markdown syntax and usage example, see Docusaurus Docs: https://docusaurus.io/docs/markdown-features/inline-toc.
+
+### Customized tabs and tables
+
+To show tabbed content within Markdown files, Docusaurus provides `<Tabs>` components out-of-the-box. For more information, see https://docusaurus.io/docs/markdown-features/tabs. 
 
 
 
-https://docusaurus.io/docs/markdown-features/admonitions
+
+
 
 
