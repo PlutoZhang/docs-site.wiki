@@ -486,7 +486,7 @@ For more information about how the sidebard works,  see Docusaurus Docs: https:/
 
 Docusaurus supports the [standard Markdown syntax](https://daringfireball.net/projects/markdown/syntax), and also uses [MDX](https://mdxjs.com/) as the parsing engine, which can do much more than just parsing Markdown, like rendering React components inside your documents. 
 
-### note (note, tip, warning, error).
+### Note (note, tip, warning, error)
 
 Admonitions are wrapped by a set of 3 colons. For more information about the markdown syntax, see Docusaurus Docs: https://docusaurus.io/docs/markdown-features/admonitions. 
 
